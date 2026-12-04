@@ -54,3 +54,12 @@ output/
 # Python byte-code from local scripts
 __pycache__/
 *.pyc
+
+# Editor/IDE and OS local state (never commit)
+.fleet/
+.vs/
+.zed/
+.history/
+*.code-workspace
+*.iml
+Thumbs.db
